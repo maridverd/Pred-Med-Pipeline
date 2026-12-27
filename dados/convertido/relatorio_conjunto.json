@@ -1,0 +1,35 @@
+{
+  "review_id": "CD016297",
+  "data_fim_busca": "2025/08/07",
+  "pubmed_query": "((((\"Dementia\"[Mesh]) OR (\"Delirium\"[Mesh]) OR (\"Neurocognitive Disorders\"[Mesh]) OR (dement*[Title/Abstract]) OR (alzheimer*[Title/Abstract]) OR (deliri*[Title/Abstract]) OR (\"chronic cerebrovascular\"[Title/Abstract:~2]) OR ((\"organic brain disease\"[Title/Abstract] OR \"organic brain syndrome\"[Title/Abstract])) OR (\"benign senescent forgetfulness\"[Title/Abstract]) OR (cerebr* deteriorat*[Title/Abstract]) OR (cerebral* insufficient*[Title/Abstract]) OR (cognit* impair*[Title/Abstract]) OR (\"Cognition Disorders\"[Mesh]) OR (MCI[Title/Abstract]) OR (\"Alzheimer Disease\"[Mesh]) OR ((\"N-MCI\"[Title/Abstract] OR \"A-MCI\"[Title/Abstract] OR \"M-MCI\"[Title/Abstract])) OR (((cognit*[Title/Abstract] OR memory[Title/Abstract] OR cerebr*[Title/Abstract] OR mental*[Title/Abstract]) AND (declin*[Title/Abstract] OR impair*[Title/Abstract] OR deteriorat*[Title/Abstract] OR degenerat*[Title/Abstract] OR complain*[Title/Abstract] OR disturb*[Title/Abstract] OR disorder*[Title/Abstract]))) OR (preclinical AD[Title/Abstract]) OR (pre-clinical AD[Title/Abstract]) OR ((\"preclinical alzheimer*\"[Title/Abstract] OR \"pre-clinical alzheimer*\"[Title/Abstract])) OR ((aMCI[Title/Abstract] OR MCIa[Title/Abstract])) OR ((\"CDR 0.5\"[Title/Abstract] OR \"clinical dementia rating scale 0.5\"[Title/Abstract])) OR ((\"GDS 3\"[Title/Abstract] OR \"stage 3 GDS\"[Title/Abstract])) OR ((\"global deterioration scale\"[Title/Abstract] AND \"stage 3\"[Title/Abstract])) OR (\"mild neurocognit* disorder*\"[Title/Abstract]) OR ((prodrom*[Title/Abstract] AND dement*[Title/Abstract])) OR ((episodic*[Title/Abstract] AND memory[Title/Abstract])) OR ((\"preclinical dementia\"[Title/Abstract] OR \"pre-clinical dementia\"[Title/Abstract])) OR (tauopath*[Title/Abstract]) OR (\"Tauopathies\"[Mesh]) OR ((early[Title/Abstract] OR mild[Title/Abstract]) AND (dementia[Title/Abstract] OR alzheimer[Title/Abstract])))) AND (((\"Antibodies, Monoclonal\"[Mesh]) OR (Monoclonal antibod*[Title/Abstract]) OR (amyloidβ-targeting monoclonal antibod*[Title/Abstract]) OR (Antiamyloid Monoclonal Antibod*[Title/Abstract]) OR (anti-amyloid-beta antibod*[Title/Abstract]) OR (\"aducanumab\"[Supplementary Concept]) OR (BIIB-037[Title/Abstract] OR BIIB037[Title/Abstract] OR aduhelm[Title/Abstract] OR aducanumab-avwa[Title/Abstract] OR aducanumab[Title/Abstract] OR aduhelm[Title/Abstract]) OR (bapineuzumab[Supplementary Concept] OR bapineuzumab[Title/Abstract] OR AAB-001[Title/Abstract] OR AAB 001[Title/Abstract]) OR (\"crenezumab\"[Supplementary Concept]) OR (MABT5102A[Title/Abstract] OR MABT-5102A[Title/Abstract] OR RG7412[Title/Abstract] OR RG-7412[Title/Abstract] OR crenezumab[Title/Abstract]) OR (\"donanemab\"[Supplementary Concept]) OR (donanemab[Title/Abstract] OR kisunla[Title/Abstract]) OR (gantenerumab[Supplementary Concept]) OR (R04909832[Title/Abstract] OR RO-4909832[Title/Abstract] OR R-04909832[Title/Abstract] OR RG-1450[Title/Abstract] OR RG1450[Title/Abstract] OR R-1450[Title/Abstract] OR R1450[Title/Abstract] OR gantenerumab[Title/Abstract]) OR (\"lecanemab\"[Supplementary Concept]) OR (BAN2401[Title/Abstract] OR BAN-2401[Title/Abstract] OR BAN 2401[Title/Abstract] OR leqembi[Title/Abstract] OR lecanemab-irmb[Title/Abstract] OR lecanemab[Title/Abstract] OR leqembi[Title/Abstract]) OR (\"ponezumab\"[Supplementary Concept]) OR (PF-04360365[Title/Abstract] OR RN-1219[Title/Abstract] OR ponezumab[Title/Abstract]) OR (\"solanezumab\"[Supplementary Concept]) OR (LY 2062430[Title/Abstract] OR LY-2062430[Title/Abstract] OR LY2062430[Title/Abstract] OR solanezumab[Title/Abstract])))) AND ((((randomized controlled trial[pt]) OR (controlled clinical trial[pt]) OR (randomized[Title/abstract]) OR (placebo[Title/abstract]) OR (drug therapy[sh]) OR (randomly[Title/abstract]) OR (trial[Title/abstract]) OR (groups[Title/abstract]))) NOT ((animals[Mesh] NOT humans[Mesh])))",
+  "ctgov": [
+    "",
+    ""
+  ],
+  "exportacoes": [
+    "pubmed_api"
+  ],
+  "n_bruto": 2437,
+  "n_final": 2526,
+  "n_label1": 167,
+  "n_label_conteudo1": 56,
+  "recall_busca_registros": 0.42857142857142855,
+  "prisma_autores": {
+    "por_fonte": {
+      "CENTRAL": 8001,
+      "PubMed": 1285,
+      "Embase": 4195,
+      "ClinicalTrials.gov": 93,
+      "ICTRP": 14
+    },
+    "identificados": 13588,
+    "apos_duplicatas": 12146,
+    "passaram_triagem": 191,
+    "nao_recuperados": 13,
+    "texto_completo": 178
+  },
+  "ongoing_awaiting": "excluir",
+  "incluir_relevantes_fora_da_busca": true,
+  "somente_com_abstract": false,
+  "n_inseridos": 98
+}

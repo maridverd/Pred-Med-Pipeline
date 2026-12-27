@@ -1,0 +1,182 @@
+{
+  "CFG": {
+    "data_dir": "dados/exemplo_sintetico",
+    "results_dir": "resultados",
+    "cache_dir": "cache",
+    "seed": 42,
+    "n_random_runs": 20,
+    "recall_target": 0.95,
+    "recall_at_pcts": [
+      5,
+      10,
+      20
+    ],
+    "ndcg_k": 10,
+    "track_co2": false,
+    "extractor": "kamalkraj/BioELECTRA-PICO",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "pico_weights": {
+      "P": 0.25,
+      "I": 0.25,
+      "C": 0.25,
+      "O": 0.25
+    },
+    "aggregation": "weighted_mean",
+    "missing_field": "abstract_fallback",
+    "c_source": "I",
+    "query_format": "plain",
+    "rerank_k": 100,
+    "batch_size": 32
+  },
+  "runs": {
+    "B0_aleatorio": {
+      "config": {
+        "n_runs": 20
+      },
+      "timing": {},
+      "extra": {}
+    },
+    "B0_ordem_original": {
+      "config": {},
+      "timing": {},
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:11",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "B1_bm25": {
+      "config": {
+        "query": "PICO alvo concatenado"
+      },
+      "timing": {
+        "bm25": {
+          "seconds": 0.00317488200016669,
+          "s_per_1000": 0.21165880001111267
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:11",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "B2_emb_abstract": {
+      "config": {
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "query_format": "plain"
+      },
+      "timing": {
+        "embed_abstract": {
+          "seconds": 1.0300209179995363,
+          "s_per_1000": 68.66806119996909
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:15",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "B3_ce_abstract": {
+      "config": {
+        "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+      },
+      "timing": {
+        "cross_encoder_full": {
+          "seconds": 1.554039969999394,
+          "s_per_1000": 103.60266466662627
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:16",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "R0_ref_1a_etapa": {
+      "config": {
+        "extractor": "kamalkraj/BioELECTRA-PICO",
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "pico_weights": {
+          "P": 0.25,
+          "I": 0.25,
+          "C": 0.25,
+          "O": 0.25
+        },
+        "aggregation": "weighted_mean",
+        "missing_field": "abstract_fallback",
+        "c_source": "I"
+      },
+      "timing": {
+        "extracao": {
+          "seconds": 0.7657247739998638,
+          "s_per_1000": 51.04831826665759
+        },
+        "similaridade+agregacao": {
+          "seconds": 0.2657414109999081,
+          "s_per_1000": 17.716094066660542
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:18",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "B4_pico_gabarito": {
+      "config": {
+        "extractor": "gabarito humano",
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "pico_weights": {
+          "P": 0.25,
+          "I": 0.25,
+          "C": 0.25,
+          "O": 0.25
+        },
+        "aggregation": "weighted_mean",
+        "missing_field": "abstract_fallback",
+        "c_source": "I"
+      },
+      "timing": {
+        "similaridade+agregacao": {
+          "seconds": 0.09223193399975571,
+          "s_per_1000": 6.148795599983714
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T21:04:19",
+      "data_dir": "dados/exemplo_sintetico"
+    },
+    "R1_ref_rerank@100": {
+      "config": {
+        "extractor": "kamalkraj/BioELECTRA-PICO",
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "pico_weights": {
+          "P": 0.25,
+          "I": 0.25,
+          "C": 0.25,
+          "O": 0.25
+        },
+        "aggregation": "weighted_mean",
+        "missing_field": "abstract_fallback",
+        "c_source": "I",
+        "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "k": 100
+      },
+      "timing": {
+        "extracao": {
+          "seconds": 0.7657247739998638,
+          "s_per_1000": 51.04831826665759
+        },
+        "similaridade+agregacao": {
+          "seconds": 0.2657414109999081,
+          "s_per_1000": 17.716094066660542
+        },
+        "rerank@100": {
+          "seconds": 0.004766398999890953,
+          "s_per_1000": 0.3177599333260635
+        }
+      },
+      "extra": {
+        "recall_1a_etapa@k": {
+          "SYN001": 1.0,
+          "SYN002": 1.0
+        }
+      },
+      "timestamp": "2026-12-03T21:04:19",
+      "data_dir": "dados/exemplo_sintetico"
+    }
+  }
+}

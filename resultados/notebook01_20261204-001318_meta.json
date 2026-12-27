@@ -1,0 +1,159 @@
+{
+  "CFG": {
+    "data_dir": "dados/convertido",
+    "results_dir": "resultados",
+    "cache_dir": "cache",
+    "seed": 42,
+    "n_random_runs": 20,
+    "recall_target": 0.95,
+    "recall_at_pcts": [
+      5,
+      10,
+      20
+    ],
+    "ndcg_k": 10,
+    "track_co2": false,
+    "extractor": "kamalkraj/BioELECTRA-PICO",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "pico_weights": {
+      "P": 0.25,
+      "I": 0.25,
+      "C": 0.25,
+      "O": 0.25
+    },
+    "aggregation": "weighted_mean",
+    "missing_field": "abstract_fallback",
+    "c_source": "I",
+    "query_format": "plain",
+    "rerank_k": 100,
+    "batch_size": 32,
+    "label_col": "label",
+    "rodar_ce_completo": true
+  },
+  "runs": {
+    "B0_aleatorio": {
+      "config": {
+        "n_runs": 20
+      },
+      "timing": {},
+      "extra": {}
+    },
+    "B0_ordem_original": {
+      "config": {},
+      "timing": {},
+      "extra": {},
+      "timestamp": "2026-12-03T23:40:31",
+      "data_dir": "dados/convertido"
+    },
+    "B1_bm25": {
+      "config": {
+        "query": "PICO alvo concatenado"
+      },
+      "timing": {
+        "bm25": {
+          "seconds": 0.22497843599921907,
+          "s_per_1000": 0.08906509738686424
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T23:40:31",
+      "data_dir": "dados/convertido"
+    },
+    "B2_emb_abstract": {
+      "config": {
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "query_format": "plain"
+      },
+      "timing": {
+        "embed_abstract": {
+          "seconds": 88.38567664499897,
+          "s_per_1000": 34.9903708016623
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T23:42:14",
+      "data_dir": "dados/convertido"
+    },
+    "B3_ce_abstract": {
+      "config": {
+        "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+      },
+      "timing": {
+        "cross_encoder_full": {
+          "seconds": 289.2399921240012,
+          "s_per_1000": 114.50514335867031
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-03T23:47:03",
+      "data_dir": "dados/convertido"
+    },
+    "R0_ref_1a_etapa": {
+      "config": {
+        "extractor": "kamalkraj/BioELECTRA-PICO",
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "pico_weights": {
+          "P": 0.25,
+          "I": 0.25,
+          "C": 0.25,
+          "O": 0.25
+        },
+        "aggregation": "weighted_mean",
+        "missing_field": "abstract_fallback",
+        "c_source": "I"
+      },
+      "timing": {
+        "extracao": {
+          "seconds": 1623.697548369998,
+          "s_per_1000": 601.8152514343951
+        },
+        "similaridade+agregacao": {
+          "seconds": 42.06268035700123,
+          "s_per_1000": 16.65189246120397
+        }
+      },
+      "extra": {},
+      "timestamp": "2026-12-04T00:13:18",
+      "data_dir": "dados/convertido"
+    },
+    "R1_ref_rerank@100": {
+      "config": {
+        "extractor": "kamalkraj/BioELECTRA-PICO",
+        "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+        "pico_weights": {
+          "P": 0.25,
+          "I": 0.25,
+          "C": 0.25,
+          "O": 0.25
+        },
+        "aggregation": "weighted_mean",
+        "missing_field": "abstract_fallback",
+        "c_source": "I",
+        "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "k": 100
+      },
+      "timing": {
+        "extracao": {
+          "seconds": 1623.697548369998,
+          "s_per_1000": 601.8152514343951
+        },
+        "similaridade+agregacao": {
+          "seconds": 42.06268035700123,
+          "s_per_1000": 16.65189246120397
+        },
+        "rerank@100": {
+          "seconds": 0.005018535000999691,
+          "s_per_1000": 0.0019867517818684447
+        }
+      },
+      "extra": {
+        "recall_1a_etapa@k": {
+          "CD016297": 0.15568862275449102
+        }
+      },
+      "timestamp": "2026-12-04T00:13:18",
+      "data_dir": "dados/convertido"
+    }
+  }
+}

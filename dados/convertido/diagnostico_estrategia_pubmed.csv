@@ -1,0 +1,67 @@
+linha,n,aviso,expressao
+1,231566,,"""Dementia""[Mesh]"
+2,14628,,"""Delirium""[Mesh]"
+3,350146,,"""Neurocognitive Disorders""[Mesh]"
+4,172215,,dement*[Title/Abstract]
+5,222203,,alzheimer*[Title/Abstract]
+6,25759,,deliri*[Title/Abstract]
+7,1311,,"""chronic cerebrovascular""[Title/Abstract:~2]"
+8,822,,"(""organic brain disease""[Title/Abstract] OR ""organic brain syndrome""[Title/Abstract])"
+9,18,,"""benign senescent forgetfulness""[Title/Abstract]"
+10,54,,cerebr* deteriorat*[Title/Abstract]
+11,3452,,cerebral* insufficient*[Title/Abstract]
+12,116494,,cognit* impair*[Title/Abstract]
+13,131771,,"""Cognition Disorders""[Mesh]"
+14,27862,,MCI[Title/Abstract]
+15,136202,,"""Alzheimer Disease""[Mesh]"
+16,295,,"(""N-MCI""[Title/Abstract] OR ""A-MCI""[Title/Abstract] OR ""M-MCI""[Title/Abstract])"
+17,667674,,((cognit*[Title/Abstract] OR memory[Title/Abstract] OR cerebr*[Title/Abstract] OR mental*[Title/Abstract]) AND (declin*[
+18,1302,,preclinical AD[Title/Abstract]
+19,88,,pre-clinical AD[Title/Abstract]
+20,1378,,"(""preclinical alzheimer*""[Title/Abstract] OR ""pre-clinical alzheimer*""[Title/Abstract])"
+21,2510,,(aMCI[Title/Abstract] OR MCIa[Title/Abstract])
+22,388,,"(""CDR 0.5""[Title/Abstract] OR ""clinical dementia rating scale 0.5""[Title/Abstract])"
+23,39,,"(""GDS 3""[Title/Abstract] OR ""stage 3 GDS""[Title/Abstract])"
+24,3,,"(""global deterioration scale""[Title/Abstract] AND ""stage 3""[Title/Abstract])"
+25,318,,"""mild neurocognit* disorder*""[Title/Abstract]"
+26,2348,,(prodrom*[Title/Abstract] AND dement*[Title/Abstract])
+27,15882,,(episodic*[Title/Abstract] AND memory[Title/Abstract])
+28,198,,"(""preclinical dementia""[Title/Abstract] OR ""pre-clinical dementia""[Title/Abstract])"
+29,6715,,tauopath*[Title/Abstract]
+30,140970,,"""Tauopathies""[Mesh]"
+31,71457,,(early[Title/Abstract] OR mild[Title/Abstract]) AND (dementia[Title/Abstract] OR alzheimer[Title/Abstract])
+32,1002718,,"((""Dementia""[Mesh]) OR (""Delirium""[Mesh]) OR (""Neurocognitive Disorders""[Mesh]) OR (dement*[Title/Abstract]) OR (alzheim"
+33,301460,,"""Antibodies, Monoclonal""[Mesh]"
+34,218823,,Monoclonal antibod*[Title/Abstract]
+35,0,,amyloidβ-targeting monoclonal antibod*[Title/Abstract]
+36,17,,Antiamyloid Monoclonal Antibod*[Title/Abstract]
+37,60,,anti-amyloid-beta antibod*[Title/Abstract]
+38,308,,"""aducanumab""[Supplementary Concept]"
+39,619,,BIIB-037[Title/Abstract] OR BIIB037[Title/Abstract] OR aduhelm[Title/Abstract] OR aducanumab-avwa[Title/Abstract] OR adu
+40,172,,bapineuzumab[Supplementary Concept] OR bapineuzumab[Title/Abstract] OR AAB-001[Title/Abstract] OR AAB 001[Title/Abstract
+41,36,,"""crenezumab""[Supplementary Concept]"
+42,65,"PubMed: {'phrasesnotfound': ['MABT-5102A', 'RG7412', 'RG-7412'], 'fieldsnotfound': []}",MABT5102A[Title/Abstract] OR MABT-5102A[Title/Abstract] OR RG7412[Title/Abstract] OR RG-7412[Title/Abstract] OR crenezum
+43,49,,"""donanemab""[Supplementary Concept]"
+44,254,,donanemab[Title/Abstract] OR kisunla[Title/Abstract]
+45,57,,gantenerumab[Supplementary Concept]
+46,124,"PubMed: {'phrasesnotfound': ['R04909832', 'RO-4909832', 'R-04909832', 'RG-1450', 'RG1450', 'R-1450'], 'fieldsnotfound': []}",R04909832[Title/Abstract] OR RO-4909832[Title/Abstract] OR R-04909832[Title/Abstract] OR RG-1450[Title/Abstract] OR RG14
+47,96,,"""lecanemab""[Supplementary Concept]"
+48,538,"PubMed: {'phrasesnotfound': ['BAN-2401'], 'fieldsnotfound': []}",BAN2401[Title/Abstract] OR BAN-2401[Title/Abstract] OR BAN 2401[Title/Abstract] OR leqembi[Title/Abstract] OR lecanemab-
+49,11,,"""ponezumab""[Supplementary Concept]"
+50,14,"PubMed: {'phrasesnotfound': ['RN-1219'], 'fieldsnotfound': []}",PF-04360365[Title/Abstract] OR RN-1219[Title/Abstract] OR ponezumab[Title/Abstract]
+51,105,,"""solanezumab""[Supplementary Concept]"
+52,177,"PubMed: {'phrasesnotfound': ['2062430', 'LY-2062430'], 'fieldsnotfound': []}",LY 2062430[Title/Abstract] OR LY-2062430[Title/Abstract] OR LY2062430[Title/Abstract] OR solanezumab[Title/Abstract]
+53,396094,"PubMed: {'phrasesnotfound': ['MABT-5102A', 'RG7412', 'RG-7412', 'R04909832', 'RO-4909832', 'R-04909832', 'RG-1450', 'RG1450', 'R-1450', 'BAN-2401', 'RN-1219', '2062430', 'LY-2062430'], 'fieldsnotfound","((""Antibodies, Monoclonal""[Mesh]) OR (Monoclonal antibod*[Title/Abstract]) OR (amyloidβ-targeting monoclonal antibod*[Ti"
+54,6479,"PubMed: {'phrasesnotfound': ['MABT-5102A', 'RG7412', 'RG-7412', 'R04909832', 'RO-4909832', 'R-04909832', 'RG-1450', 'RG1450', 'R-1450', 'BAN-2401', 'RN-1219', '2062430', 'LY-2062430'], 'fieldsnotfound","(((""Dementia""[Mesh]) OR (""Delirium""[Mesh]) OR (""Neurocognitive Disorders""[Mesh]) OR (dement*[Title/Abstract]) OR (alzhei"
+55,645297,,randomized controlled trial[pt]
+56,735997,,controlled clinical trial[pt]
+57,772300,,randomized[Title/abstract]
+58,268657,,placebo[Title/abstract]
+59,2857749,,drug therapy[sh]
+60,467321,,randomly[Title/abstract]
+61,902394,,trial[Title/abstract]
+62,2939012,,groups[Title/abstract]
+63,6482105,,((randomized controlled trial[pt]) OR (controlled clinical trial[pt]) OR (randomized[Title/abstract]) OR (placebo[Title/
+64,5378179,,(animals[Mesh] NOT humans[Mesh])
+65,5689323,,(((randomized controlled trial[pt]) OR (controlled clinical trial[pt]) OR (randomized[Title/abstract]) OR (placebo[Title
+66,2439,"PubMed: {'phrasesnotfound': ['MABT-5102A', 'RG7412', 'RG-7412', 'R04909832', 'RO-4909832', 'R-04909832', 'RG-1450', 'RG1450', 'R-1450', 'BAN-2401', 'RN-1219', '2062430', 'LY-2062430'], 'fieldsnotfound","((((""Dementia""[Mesh]) OR (""Delirium""[Mesh]) OR (""Neurocognitive Disorders""[Mesh]) OR (dement*[Title/Abstract]) OR (alzhe"
